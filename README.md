@@ -2,6 +2,8 @@
 
 A static blog landing page built with semantic **HTML5** and **CSS3** (Flexbox), implemented from a design mockup as a layout exercise.
 
+**Live demo:** https://mmanesyan.github.io/web-page
+
 ## Sections
 
 - Header with logo, navigation and a *Buy Me A Coffee* call to action
@@ -32,3 +34,7 @@ white_project/
 
 - Responsive breakpoints for tablet and mobile
 - Working search and subscribe form handling
+
+## License
+
+[MIT](LICENSE)
